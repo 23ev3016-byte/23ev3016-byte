@@ -20,7 +20,7 @@
 ### 🧑‍💻 About me
 - ⚡ **Electrical engineer who writes software** — I like problems where hardware, power and AI meet
 - 🎙️ Building **Aura**, a real-time voice AI companion (Gemini Live, wake word, memory, face-emotion)
-- 🏫 Built **CampusTwin**, a 3D digital twin of my campus, playable in the browser
+- 🏫 Built a **Campus Digital Twin** of RGIPT Bengaluru: Android app, Flask server and a 3D tour in the browser
 - 🔌 Co-built **GridGuard** on AWS — schedules geysers so a building's transformer never overloads
 - 🏭 Interned at **NTPC Unchahar** (electrical maintenance, 2026)
 - 🌱 Learning **AI agents, system design and open source** (aiming for GSoC)
@@ -69,6 +69,7 @@
       <h3>🎧 <a href="https://github.com/23ev3016-byte/aura">Aura</a></h3>
       <p>AI DJ & voice companion — reads your mood from face, voice and words, talks back in real time and plays matching music.</p>
       <p><code>React</code> <code>TypeScript</code> <code>FastAPI</code> <code>Gemini Live</code> <code>ONNX</code> <code>MediaPipe</code></p>
+      <a href="https://13-205-29-113.sslip.io"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge" alt="Live demo"></a>
       <a href="https://github.com/23ev3016-byte/aura"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
     <td width="50%" valign="top">
@@ -81,17 +82,18 @@
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>🏫 <a href="https://github.com/23ev3016-byte/campus-tour">CampusTwin</a></h3>
-      <p>3D digital twin of RGIPT Jais campus that you can walk around right in your browser.</p>
-      <p><code>Unity</code> <code>C#</code> <code>WebGL</code> <code>GitHub Pages</code></p>
+      <h3>🏫 <a href="https://github.com/23ev3016-byte/campus-digital-twin">Campus Digital Twin</a></h3>
+      <p>Digital twin of the RGIPT Bengaluru campus: a phone app measures real objects, a server maps them, and a multiplayer 3D tour shows them in your browser.</p>
+      <p><code>Kotlin</code> <code>YOLO</code> <code>ARCore</code> <code>Flask</code> <code>Unity</code> <code>WebGL</code></p>
       <a href="https://23ev3016-byte.github.io/campus-tour/"><img src="https://img.shields.io/badge/Play_Now-36BCF7?style=for-the-badge&logo=unity&logoColor=white" alt="Play now"></a>
-      <a href="https://github.com/23ev3016-byte/campus-tour"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://github.com/23ev3016-byte/campus-digital-twin"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
     <td width="50%" valign="top">
-      <h3>📍 <a href="https://github.com/23ev3016-byte/college-tracking-system">Campus Tracker</a></h3>
-      <p>Live GPS map of campus objects with phone photo upload and AI identification.</p>
-      <p><code>Flask</code> <code>Leaflet</code> <code>YOLO11</code> <code>Gemini</code></p>
-      <a href="https://github.com/23ev3016-byte/college-tracking-system"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <h3>💼 <a href="https://github.com/23ev3016-byte/CareerPilot">CareerPilot</a></h3>
+      <p>Job search workspace that finds openings on public job boards, explains why each one fits, and tracks applications.</p>
+      <p><code>FastAPI</code> <code>SQLite</code> <code>JavaScript</code></p>
+      <a href="https://careerpilot-ai-demo.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge" alt="Live demo"></a>
+      <a href="https://github.com/23ev3016-byte/CareerPilot"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
   </tr>
 </table>
