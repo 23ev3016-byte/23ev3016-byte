@@ -21,9 +21,11 @@
 - ⚡ **Electrical engineer who writes software** — I like problems where hardware, power and AI meet
 - 🎙️ Building **Aura**, a real-time voice AI companion (Gemini Live, wake word, memory, face-emotion)
 - 🏫 Built a **Campus Digital Twin** of RGIPT Bengaluru: Android app, Flask server and a 3D tour in the browser
-- 🔌 Co-built **GridGuard** on AWS — schedules geysers so a building's transformer never overloads
+- 🔌 Co-built **GridGuard** on AWS — schedules geysers so a building stays within its power limit (simulated)
 - 🏭 Interned at **NTPC Unchahar** (electrical maintenance, 2026)
 - 🌱 Learning **AI agents, system design and open source** (aiming for GSoC)
+
+- 📅 **Available from January 2027** · [LinkedIn](https://www.linkedin.com/in/manas-mishra-48aa0b297)
 
 ---
 
@@ -31,12 +33,12 @@
 
 <p align="center"><b>💻 Languages</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=py,ts,js,java,cs&theme=dark" alt="Languages">
+  <img src="https://skillicons.dev/icons?i=py,c,java&theme=dark" alt="Languages: Python, C, Java">
 </p>
 
-<p align="center"><b>🎨 Frontend & 3D</b></p>
+<p align="center"><b>🎨 Used in projects: frontend, mobile and 3D</b></p>
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=react,vite,html,css,unity&theme=dark" alt="Frontend and 3D">
+  <img src="https://skillicons.dev/icons?i=js,ts,react,kotlin,cs,unity&theme=dark" alt="Frontend and 3D">
 </p>
 
 <p align="center"><b>⚙️ Backend & Data</b></p>
@@ -83,17 +85,17 @@
   <tr>
     <td width="50%" valign="top">
       <h3>🏫 <a href="https://github.com/23ev3016-byte/campus-digital-twin">Campus Digital Twin</a></h3>
-      <p>Digital twin of the RGIPT Bengaluru campus: a phone app measures real objects, a server maps them, and a multiplayer 3D tour shows them in your browser.</p>
+      <p>Digital twin of the RGIPT Bengaluru campus: a phone app measures real objects, a server maps them, and a 3D tour with a 2022-to-future timeline shows them in your browser.</p>
       <p><code>Kotlin</code> <code>YOLO</code> <code>ARCore</code> <code>Flask</code> <code>Unity</code> <code>WebGL</code></p>
       <a href="https://23ev3016-byte.github.io/campus-tour/"><img src="https://img.shields.io/badge/Play_Now-36BCF7?style=for-the-badge&logo=unity&logoColor=white" alt="Play now"></a>
       <a href="https://github.com/23ev3016-byte/campus-digital-twin"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
     <td width="50%" valign="top">
-      <h3>💼 <a href="https://github.com/23ev3016-byte/CareerPilot">CareerPilot</a></h3>
+      <h3>💼 <a href="https://github.com/23ev3016-byte/careerpilot-job-search">CareerPilot</a></h3>
       <p>Job search workspace that finds openings on public job boards, explains why each one fits, and tracks applications.</p>
       <p><code>FastAPI</code> <code>SQLite</code> <code>JavaScript</code></p>
-      <a href="https://careerpilot-ai-demo.onrender.com"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge" alt="Live demo"></a>
-      <a href="https://github.com/23ev3016-byte/CareerPilot"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
+      <a href="https://careerpilot-demo-13-205-29-113.sslip.io"><img src="https://img.shields.io/badge/Live_Demo-36BCF7?style=for-the-badge" alt="Live demo"></a>
+      <a href="https://github.com/23ev3016-byte/careerpilot-job-search"><img src="https://img.shields.io/badge/Code-181717?style=for-the-badge&logo=github&logoColor=white" alt="Code"></a>
     </td>
   </tr>
 </table>
