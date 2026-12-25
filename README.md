@@ -1,10 +1,10 @@
 <h1 align="center">Hi, I'm Manas Mishra ⚡</h1>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Tech%20Portfolio&fontSize=44&fontColor=36BCF7&fontAlignY=38&desc=AI%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Digital%20Twins%20%E2%80%A2%20Smart%20Grid&descAlignY=62&descSize=16&animation=fadeIn" alt="Tech Portfolio" width="100%">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=140&section=header&text=Tech%20Portfolio&fontSize=44&fontColor=36BCF7&fontAlignY=38&desc=AI%20%E2%80%A2%20Python%20%E2%80%A2%20Digital%20Twins%20%E2%80%A2%20Smart%20Grid&descAlignY=62&descSize=16&animation=fadeIn" alt="Tech Portfolio" width="100%">
 </p>
 
-<p align="center"><b>Electrical Engineer (EV) · AI & Full-Stack Developer · RGIPT '27</b></p>
+<p align="center"><b>Electrical Engineering (EV) student · AI applications and Python backend · RGIPT '27</b></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=36BCF7&center=true&vCenter=true&width=620&lines=I+build+AI+that+talks%2C+sees+and+saves+power;Real-time+voice+AI+with+Gemini+Live;3D+campus+digital+twins+in+Unity;Smart-grid+load+scheduling+on+AWS" alt="Typing intro">
